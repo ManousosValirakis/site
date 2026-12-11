@@ -17,8 +17,8 @@
     {% assign image = site.figure | find_exp:"item","item.image_url contains figure" %} 
     {% capture url %}{{ image.image_url }}{% endcapture %} 
     {% if url %}
-      <a href="/figure/{{ figure }}/">
-          <img src="{{ url | relative_url }}" %}">
+      <a href="{{ '/figure/' | append: figure | append: '/' | relative_url }}">
+    <img src="{{ url | relative_url }}">
       </a>
     {% endif %}
   {% endfor %}
