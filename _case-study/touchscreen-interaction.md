@@ -1,4 +1,3 @@
-
 ---
 author: ManousosValirakis
 title: "Η εξέλιξη του λογισμικού αλληλεπίδρασης μέσω οθονών αφής: Από το IBM Simon στο Apple iPhone"
